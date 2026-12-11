@@ -46,7 +46,7 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 
 - [Furniture & home furnishings](https://getglobex.com/furniture.html): Furniture & home furnishings sourcing for US importers.
 - [Plastic packaging & household products](https://getglobex.com/plastics.html): Plastic packaging & household products sourcing for US importers.
-- [Agriculture](https://getglobex.com/rfq.html): Banana, durian and coffee (HS 0803.90, 0810.60, 0901, 2101.11). US imports $15.6B (UN Comtrade, Aug 2025–Jul 2026). Describe what you need and we’ll match you.
+- [Agriculture](https://getglobex.com/rfq.html): Banana, durian and coffee (HS 0803.90, 0810.60, 0901, 2101.11; US imports $15.6B, UN Comtrade, Aug 2025–Jul 2026), plus cashew (HS 0801.31/.32), black pepper (0904.11/.12), cinnamon (0906) and dried fruit (0813). Describe what you need and we’ll match you.
 
 ## Languages
 
