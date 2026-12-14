@@ -149,13 +149,14 @@
     var form = document.getElementById(formId);
     var success = document.getElementById(successId);
     var note = form && form.querySelector('.form-note');
+    var noteText = note ? note.textContent : '';
     if (!form) return;
 
     form.querySelectorAll('input, textarea, select').forEach(function (f) {
       f.addEventListener('input', function () {
         clearFieldError(f);
         if (note && note.classList.contains('err')) {
-          note.textContent = t('Online requests open soon.');
+          note.textContent = noteText;
           note.className = 'form-note';
         }
       });
@@ -210,12 +211,51 @@
         success.classList.add('show');
         if (formId === 'rfqForm') showLocalSummary('rfqSummary', 'rfqCopySummary', summary);
         if (formId === 'joinForm') showLocalSummary('joinSummary', 'joinCopySummary', summary);
+        if (formId === 'sampleForm') showLocalSummary('sampleSummary', 'sampleCopySummary', sampleSummary(form));
         success.focus();
       }
     });
   }
 
+
+  // Sample request page (catalog): fill Product and category from ?product=&cat=. Nothing is stored, sent or put in the URL.
+  var SAMPLE_PRODUCTS = {"plastics-pet-bottles":"PET bottles (beverage, juice, household)","plastics-hdpe-bottles":"HDPE bottles and jugs","plastics-jars":"Wide-mouth plastic jars","plastics-caps-closures":"Caps, lids and closures","plastics-food-containers":"Food containers with lids","plastics-storage-boxes":"Household storage boxes and baskets","plastics-bags-pouches":"Plastic bags and zipper pouches","plastics-kitchenware-cups":"Reusable cups and kitchenware","plastics-organizers":"Plastic organizers and hangers","furniture-dining-chairs":"Solid wood dining chairs","furniture-dining-tables":"Dining tables","furniture-accent-chairs":"Upholstered armchairs and accent chairs","furniture-sofas":"Sofas and sectionals","furniture-beds":"Beds and headboards","furniture-bedroom-case-goods":"Nightstands and dressers","furniture-cabinets-sideboards":"Cabinets and sideboards","furniture-outdoor":"Outdoor furniture (teak, acacia, eucalyptus)","furniture-rattan-wicker":"Rattan, wicker and bamboo furniture","cashew-raw-white-kernels":"Raw white cashew kernels (W180 / W240 / W320)","cashew-splits-pieces":"Cashew splits and pieces (LP / SP / BB)","cashew-roasted-salted-skinless":"Roasted salted cashews, skinless (W180 / W240 / W320)","cashew-roasted-salted-skin-on":"Roasted salted cashews, skin-on (W180 / W210 / W240 / W320)","cashew-roasted-unsalted":"Roasted unsalted cashews, skin-on or skinless","cashew-flavored-coated":"Flavored and coated cashews (garlic chili, wasabi, cheese and more)","black-pepper-black-500gl":"Whole black pepper, 500 g/l","black-pepper-black-550gl":"Whole black pepper, 550 g/l","black-pepper-black-steam-sterilized":"Steam-sterilized black pepper","black-pepper-white-pepper":"Whole white pepper","black-pepper-ground-black":"Ground and cracked black pepper","coffee-green-robusta-g1":"Green Robusta, Grade 1 (screen 16)","coffee-green-robusta-g2":"Green Robusta, Grade 2 (screen 13)","coffee-wet-processed-robusta":"Wet-processed (washed) Robusta","coffee-green-arabica":"Green Arabica","coffee-roasted-whole-bean":"Roasted whole-bean coffee","coffee-roasted-ground":"Roasted ground coffee","dried-fruit-soft-dried-mango":"Soft-dried mango slices","dried-fruit-dried-pineapple":"Dried pineapple","dried-fruit-dried-jackfruit":"Dried jackfruit","dried-fruit-dried-dragon-fruit":"Dried dragon fruit slices","dried-fruit-mixed-tropical":"Mixed dried tropical fruit"};
+  var SAMPLE_CATS = { plastics: 1, furniture: 1, agriculture: 1 };
+  var SAMPLE_LABELS = [
+    ['company_name', 'Company name'], ['company_website', 'Company website'], ['country', 'Country'], ['product', 'Product'],
+    ['monthly_volume', 'Expected monthly volume'], ['delivery_address', 'Sample delivery address'],
+    ['contact_name', 'Your name'], ['contact_email', 'Work email'], ['category', 'Category']
+  ];
+  function sampleSummary(form) {
+    return SAMPLE_LABELS.map(function (p) {
+      var el = form.elements[p[0]];
+      var v = el ? (el.value || '').trim() : '';
+      return v ? p[1] + ': ' + v : '';
+    }).filter(Boolean).join('\n');
+  }
+  (function () {
+    var form = document.getElementById('sampleForm');
+    if (!form || !window.URLSearchParams) return;
+    var q = new URLSearchParams(window.location.search);
+    var id = (q.get('product') || '').slice(0, 80);
+    var cat = (q.get('cat') || '').toLowerCase();
+    var prod = document.getElementById('sampleProduct');
+    if (prod && id && !prod.value) {
+      prod.value = Object.prototype.hasOwnProperty.call(SAMPLE_PRODUCTS, id) ? SAMPLE_PRODUCTS[id] : id.replace(/[^A-Za-z0-9-]/g, '').replace(/-/g, ' ');
+    }
+    if (!SAMPLE_CATS[cat] && id) cat = id.split('-')[0] === 'plastics' || id.split('-')[0] === 'furniture' ? id.split('-')[0] : (id ? 'agriculture' : '');
+    if (SAMPLE_CATS[cat]) {
+      var hid = document.getElementById('sampleCategory');
+      if (hid) hid.value = cat;
+      var list = document.querySelector('.catalog-policy-lines');
+      var li = list && list.querySelector('[data-cat="' + cat + '"]');
+      if (li && list.firstElementChild !== li) list.insertBefore(li, list.firstElementChild);
+      if (li) li.classList.add('is-match');
+    }
+  })();
+
   wireStubForm('rfqForm', 'rfqSuccess');
   wireStubForm('joinForm', 'joinSuccess');
   wireStubForm('contactForm', 'contactSuccess');
+  wireStubForm('sampleForm', 'sampleSuccess');
 })();
