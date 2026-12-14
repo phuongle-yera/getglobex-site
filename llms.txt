@@ -8,10 +8,10 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 
 - Catalogs list millions of sellers. GetGlobex shortlists the few already shipping your product to the US.
 - Not a trader, not an agent: buyers and suppliers deal directly, with no paid ranking.
-- Built for small and mid-size US importers. Any product, suppliers worldwide.
+- Built for small and mid-size US importers. Suppliers worldwide.
 - Not a supplier directory: you don't scroll through listings. You describe what you need and get a short list.
 - Evidence: we look at public US customs and import records (for example, bill of lading records). That is a signal, not a certification.
-- We're matching first in furniture & home furnishings, plastic packaging & household products, and agriculture; any product is welcome.
+- We're matching first in furniture & home furnishings, plastic packaging & household products, and agriculture; other products are welcome.
 
 ## Key facts
 
@@ -51,11 +51,11 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 
 ## Product catalog
 
-- [Product catalog](https://getglobex.com/catalog/): Product guide to what Vietnamese suppliers make. Not a supplier directory: no factory names.
-- [Plastic packaging catalog](https://getglobex.com/catalog/plastics.html): Bottles, jars, caps, food containers and household items, with specs and what to ask for.
-- [Furniture catalog](https://getglobex.com/catalog/furniture.html): Chairs, tables, sofas, beds, cabinets and outdoor furniture, with OEM options.
+- [Product catalog](https://getglobex.com/catalog/): Product guide with grades, forms, sizes, packing and what to ask for, across plastics, furniture, cashew, black pepper, coffee and dried fruit. Suppliers worldwide. Not a supplier directory: no supplier names.
+- [Plastic packaging catalog](https://getglobex.com/catalog/plastics.html): 43 products: bottles, jars, closures, food containers, bags, film, crates and housewares.
+- [Furniture catalog](https://getglobex.com/catalog/furniture.html): 39 products: dining, living, bedroom, office, outdoor, rattan, kids and mattresses.
 - [Agriculture catalog](https://getglobex.com/catalog/agriculture.html): Cashew, black pepper, coffee and dried fruit.
-- [Cashew](https://getglobex.com/catalog/agriculture/cashew.html), [Black pepper](https://getglobex.com/catalog/agriculture/black-pepper.html), [Coffee](https://getglobex.com/catalog/agriculture/coffee.html), [Dried fruit](https://getglobex.com/catalog/agriculture/dried-fruit.html): Grades, forms, packing and what to ask for.
+- [Cashew](https://getglobex.com/catalog/agriculture/cashew.html) (30), [Black pepper](https://getglobex.com/catalog/agriculture/black-pepper.html) (13), [Coffee](https://getglobex.com/catalog/agriculture/coffee.html) (16), [Dried fruit](https://getglobex.com/catalog/agriculture/dried-fruit.html) (20): grades, forms, packing and what to ask for.
 
 ## Languages
 

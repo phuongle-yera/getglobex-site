@@ -1972,6 +1972,29 @@ main :is(ul, ol):not([class]) > li::marker, main ul.include-list > li::marker { 
 .catalog-faq { display: grid; gap: 1.5rem; }
 .catalog-faq h3 { font-size: 1.08rem; color: var(--gt-ink-on-light); margin: 0 0 .4rem; }
 .catalog-faq p { margin: 0; color: #5A6280; line-height: 1.65; }
+/* Product catalog v2: groups, jump chips, compact cards */
+.catalog-products .catalog-head { margin-bottom: 1.25rem; }
+.catalog-head .catalog-key { color: var(--gt-ink-on-light); margin: 0; line-height: 1.55; }
+.catalog-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 .5rem; scroll-margin-top: calc(var(--header-h, 64px) + 12px); }
+.catalog-chips .chip { min-height: 44px; text-decoration: none; }
+.catalog-chips .chip span { color: var(--gt-stone); font-weight: 500; margin-left: .25rem; }
+.catalog-chips .chip:focus-visible { outline: 2px solid var(--gt-indigo); outline-offset: 2px; }
+@media (max-width: 599px) {
+  .catalog-chips { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: .35rem; scrollbar-width: thin; }
+  .catalog-chips .chip { flex: 0 0 auto; white-space: nowrap; }
+}
+.catalog-group { padding-top: 2.25rem; scroll-margin-top: calc(var(--header-h, 64px) + 12px); }
+.catalog-group h2 { font-size: clamp(1.35rem, 2.6vw, 1.7rem); margin: 0 0 .35rem; color: var(--gt-ink-on-light); }
+.catalog-group-intro { color: #5A6280; margin: 0 0 1rem; line-height: 1.55; }
+.catalog-back { margin: 1rem 0 0; font-size: .9rem; }
+.catalog-back a { color: var(--gt-terracotta-hover); font-weight: 650; display: inline-flex; align-items: center; min-height: 44px; }
+@media (min-width: 1280px) { .catalog-group .catalog-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.catalog-hs { margin: 0; font-size: .82rem; font-weight: 650; color: var(--gt-indigo); letter-spacing: .01em; }
+.catalog-group .spec-list { font-size: .875rem; }
+.catalog-group .spec-list div { grid-template-columns: 6.6rem minmax(0, 1fr); }
+.spec-list dd.clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.catalog-tile .catalog-tile-count { font-size: .85rem; font-weight: 650; color: var(--gt-indigo); }
+
 .prelaunch-note { margin: 0 0 .25rem; padding: .65rem .85rem; border-left: 3px solid var(--gt-terracotta); background: rgba(0, 0, 0, .03); font-size: .9rem; line-height: 1.45; }
 .form-intro .have-ready + .have-ready { margin-top: 1rem; }
 .cat-card p.cat-card-catalog { flex: none; margin: .65rem 0 0; }
