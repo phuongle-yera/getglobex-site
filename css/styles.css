@@ -2097,3 +2097,9 @@ main > .page-hero.catalog-hero-compact:first-child { padding: 1.5rem 0 1rem; }
   .sample-banner p { font-size: 0.6rem; }
   .sample-banner .btn { padding-inline: 0.55rem; font-size: 0.78rem; }
 }
+
+/* Food catalog: certification intro (replaces "What to ask a supplier for") */
+.cert-chips { list-style: none; margin: 0 0 1.1rem; padding: 0; }
+.cert-chips li { max-width: 100%; }
+.cert-intro { margin: 0 0 1rem; line-height: 1.65; }
+.cert-cta { margin: 0 0 .5rem; }
