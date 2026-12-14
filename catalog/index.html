@@ -82,6 +82,8 @@
 <link rel="stylesheet" href="/css/fonts.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="/css/fonts.css"></noscript>
 <link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/search.css">
+<noscript><style>.gx-searchbar{display:none}</style></noscript>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232C2A5A'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23F4F6FA' stroke-width='1.5'/%3E%3Cpath d='M10 16h12M16 10v12' stroke='%23C45C3A' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
 <body class="page-catalog">
@@ -93,6 +95,7 @@
       <img class="logo-wordmark" src="/images/logo-wordmark-text.svg" width="84" height="32" alt="GetGlobex">
     </a>
     <a href="/rfq.html" class="btn btn-sm btn-accent nav-cta-compact">Find suppliers, free</a>
+    <button type="button" class="gx-search-btn" data-gx-search-open aria-label="Search products" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav id="nav" class="nav" aria-label="Primary">
       <ul class="nav-links">
@@ -113,7 +116,7 @@
 
 <div class="sample-banner">
   <div class="container sample-banner-inner">
-    <p>Request a sample, shipped directly from the factory to you.</p>
+    <p><span class="sample-banner-long">Request a sample, shipped directly from the factory to you.</span><span class="sample-banner-short">Request a sample from the factory</span></p>
     <a href="/catalog/request-sample.html" class="btn btn-sm btn-accent">Request a sample</a>
   </div>
 </div>
@@ -133,6 +136,15 @@
       </div>
       <p class="catalog-stub">Online requests open soon. Nothing is sent from this page.</p>
     </div>
+    <div class="gx-searchbar gx-searchbar-hero" data-gx-searchbar>
+      <form class="gx-sb" role="search" action="/catalog/" method="get">
+        <label class="gx-vh" for="gx-sb-in">Search products</label>
+        <input id="gx-sb-in" class="gx-sb-in" type="search" name="q" role="combobox" aria-expanded="false" aria-controls="gx-sb-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Search products">
+        <ul id="gx-sb-list" class="gx-list" role="listbox" aria-label="Search products" hidden></ul>
+        <p class="gx-empty" hidden></p>
+        <div class="gx-vh gx-live" aria-live="polite" role="status"></div>
+      </form>
+    </div>
   </div>
 </section>
 
@@ -149,24 +161,24 @@
     </div>
     <div class="catalog-grid catalog-tiles">
       <article class="catalog-tile">
-        <a class="catalog-tile-img" href="/catalog/plastics.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/catalog/plastics-pet-bottles-800w.webp" srcset="/images/catalog/plastics-pet-bottles-480w.webp 480w, /images/catalog/plastics-pet-bottles-800w.webp 800w" sizes="(max-width: 760px) 92vw, 30vw" width="800" height="800" alt=""></a>
+        <a class="catalog-tile-img" href="/catalog/plastics.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/catalog/plastics-pet-bottles-800w.webp" srcset="/images/catalog/plastics-pet-bottles-480w.webp 480w, /images/catalog/plastics-pet-bottles-800w.webp 800w, /images/catalog/plastics-pet-bottles-1024w.webp 1024w" sizes="(max-width: 760px) 92vw, 30vw" width="800" height="800" alt="" class="on-well"></a>
         <h3><a href="/catalog/plastics.html">Plastic packaging and household products</a></h3>
         <p>Bottles, jars, caps, food containers, bags, film, crates and household items, with specs and what to ask for.</p>
-        <p class="catalog-tile-count">43 products</p>
+        <p class="catalog-tile-count">74 products</p>
         <a class="btn btn-ghost btn-sm catalog-tile-cta" href="/catalog/plastics.html">See products</a>
       </article>
       <article class="catalog-tile">
-        <a class="catalog-tile-img" href="/catalog/furniture.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/catalog/furniture-dining-chairs-800w.webp" srcset="/images/catalog/furniture-dining-chairs-480w.webp 480w, /images/catalog/furniture-dining-chairs-800w.webp 800w" sizes="(max-width: 760px) 92vw, 30vw" width="800" height="800" alt=""></a>
+        <a class="catalog-tile-img" href="/catalog/furniture.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/catalog/furniture-dining-chairs-800w.webp" srcset="/images/catalog/furniture-dining-chairs-480w.webp 480w, /images/catalog/furniture-dining-chairs-800w.webp 800w, /images/catalog/furniture-dining-chairs-1024w.webp 1024w" sizes="(max-width: 760px) 92vw, 30vw" width="800" height="800" alt=""></a>
         <h3><a href="/catalog/furniture.html">Furniture and mattresses</a></h3>
         <p>Chairs, tables, sofas, beds, mattresses, cabinets and outdoor furniture, with OEM options.</p>
-        <p class="catalog-tile-count">39 products</p>
+        <p class="catalog-tile-count">101 products</p>
         <a class="btn btn-ghost btn-sm catalog-tile-cta" href="/catalog/furniture.html">See products</a>
       </article>
       <article class="catalog-tile">
-        <a class="catalog-tile-img" href="/catalog/agriculture.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/catalog/cashew-raw-white-w180-800w.webp" srcset="/images/catalog/cashew-raw-white-w180-480w.webp 480w, /images/catalog/cashew-raw-white-w180-800w.webp 800w" sizes="(max-width: 760px) 92vw, 30vw" width="800" height="800" alt=""></a>
+        <a class="catalog-tile-img" href="/catalog/agriculture.html" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/catalog/cashew-raw-white-w180-800w.webp" srcset="/images/catalog/cashew-raw-white-w180-480w.webp 480w, /images/catalog/cashew-raw-white-w180-800w.webp 800w, /images/catalog/cashew-raw-white-w180-1024w.webp 1024w" sizes="(max-width: 760px) 92vw, 30vw" width="800" height="800" alt=""></a>
         <h3><a href="/catalog/agriculture.html">Agriculture: cashew, black pepper, coffee, dried fruit</a></h3>
         <p>Grades, forms, packing and what to ask for.</p>
-        <p class="catalog-tile-count">79 products</p>
+        <p class="catalog-tile-count">216 products</p>
         <a class="btn btn-ghost btn-sm catalog-tile-cta" href="/catalog/agriculture.html">See products</a>
       </article>
     </div>
@@ -243,5 +255,7 @@
   </div>
 </footer>
 <script src="/js/main.js" defer></script>
+<script src="/js/search.js" defer></script>
+<script src="/js/finder.js" defer></script>
 </body>
 </html>
