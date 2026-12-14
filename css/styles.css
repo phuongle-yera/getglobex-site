@@ -1999,3 +1999,20 @@ main :is(ul, ol):not([class]) > li::marker, main ul.include-list > li::marker { 
 .form-intro .have-ready + .have-ready { margin-top: 1rem; }
 .cat-card p.cat-card-catalog { flex: none; margin: .65rem 0 0; }
 .cat-card p.cat-card-catalog a { color: var(--gt-terracotta-hover); font-weight: 650; }
+
+.sample-banner { background: var(--gt-canvas-deep); border-bottom: 1px solid var(--gt-line); }
+.sample-banner-inner { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.5rem 1rem; padding-block: 0.5rem; }
+.sample-banner p { margin: 0; color: var(--gt-indigo); font-size: 0.95rem; font-weight: 600; text-align: center; }
+
+.catalog-products { padding-top: 1.5rem; }
+.catalog-notes { padding-top: 2rem; padding-bottom: 2.5rem; }
+.catalog-notes .catalog-strip { background: transparent; border-bottom: 0; padding: 0 0 1.25rem; }
+.catalog-notes .catalog-head { margin-bottom: 0; }
+.moq-badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: var(--gt-radius-pill); background: var(--gt-terracotta-soft); color: var(--gt-terracotta-text); font-weight: 700; line-height: 1.4; }
+.moq-fcl { display: block; margin-top: 0.3rem; font-size: 0.82rem; }
+.catalog-hero .moq-hero { margin: -0.5rem 0 1rem; font-size: 0.9rem; font-weight: 650; color: var(--gt-terracotta-text); }
+@media (min-width: 1200px) {
+  html:lang(vi) .nav { gap: 0.5rem; }
+  html:lang(vi) .nav-links { gap: 0.5rem; }
+  html:lang(vi) .nav-cta .btn-sm { padding-left: 0.5rem; padding-right: 0.5rem; }
+}
