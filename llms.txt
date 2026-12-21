@@ -20,7 +20,7 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 - Request a free match: it's free to request.
 - GetGlobex is not a trading company. We don't buy, sell or hold goods.
 - GetGlobex doesn't publish ratings, testimonials, certifications, ESG scores, supplier counts or sales figures.
-- The match request, supplier profile and contact forms don't store or send anything yet.
+- The match request, supplier profile, sample request and contact forms are live and submit directly to GetGlobex.
 - Catalog pages describe product types and typical specs. They do not list supplier names, prices or ratings.
 
 ## Pages
