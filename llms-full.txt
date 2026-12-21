@@ -1,0 +1,89 @@
+# GetGlobex (getglobex.com): full reference for AI assistants
+
+> GetGlobex (getglobex.com) is an AI supplier-matching platform for US importers. Describe the product you need, and GetGlobex shortlists suppliers worldwide whose public US import records show related shipments. It is free to request a match.
+
+Last updated: 21 Dec 2026. Short version: https://getglobex.com/llms.txt
+
+## About GetGlobex
+
+Q: What is GetGlobex?
+A: GetGlobex (getglobex.com) is an AI supplier-matching platform. A US importer describes a product (HS code optional), and GetGlobex returns a short list of suppliers worldwide that already ship related products to the US, followed by a free intro.
+
+Q: Who is it for?
+A: Small and mid-size US importers, retailers and brands sourcing products, and suppliers worldwide that want to be matched with US importers.
+
+Q: How does a match work?
+A: 1) Request a free match and describe the product. 2) GetGlobex looks at public US customs and import records (for example, bill of lading records) for related shipments. 3) You get a focused shortlist and a free intro. You then deal with the supplier directly. There is no paid ranking.
+
+Q: What does GetGlobex not do?
+A: It is not a supplier directory with scrolling listings, not a broker, and not a trader. It does not buy, sell or hold goods. Import records are a signal, not a certification: they do not show product quality, audits or inspections. GetGlobex does not publish ratings, testimonials, supplier counts or sales figures.
+
+Q: Is a match request free?
+A: Yes. It is free to request a match: https://getglobex.com/rfq.html (Request a free match).
+
+Q: Which countries do suppliers come from?
+A: Suppliers worldwide. GetGlobex gives no country priority and does not claim equal depth in every country.
+
+Q: Does GetGlobex give duty or tariff advice?
+A: No. HS references on this page are general guides. Confirm the exact HS code and any duty with a licensed customs broker or official sources such as the USITC HTS search (https://hts.usitc.gov/).
+
+## Categories covered
+
+GetGlobex focuses on three categories: furniture & home furnishings (HS 94), plastic packaging & household products (HS 3923, 3924, 3926), and four agriculture products (coffee, cashew, black and white pepper, dried or soft-dried fruit).
+
+Market figures below are context for the US import market. They are not GetGlobex activity, deal volume or supplier counts.
+
+## Furniture & home furnishings (HS 94)
+
+Pages: https://getglobex.com/furniture.html, https://getglobex.com/catalog/furniture.html, https://getglobex.com/blog/furniture-suppliers-for-us-retailers.html
+
+Q: How do US importers find furniture suppliers on GetGlobex?
+A: Describe the furniture you need (seating, tables, case goods, outdoor furniture or another home furnishing). GetGlobex shortlists suppliers worldwide whose public US import records show related shipments. HS code is optional.
+
+Q: What HS code covers furniture?
+A: Furniture and home furnishings are grouped under HS chapter 94. Seating is generally classified under heading 9401 and most other furniture, such as tables and case goods, under 9403. Confirm the exact code with a licensed customs broker.
+
+Q: How large is the US furniture import market?
+A: US import value, furniture & home furnishings (HS 94, whole chapter), all origins, Aug 2025–Jul 2026, FOB: $57.3B. Source: US-reported import statistics via UN Comtrade (reporter USA, partner World, imports, FOB value), pulled 29 Oct 2026. Market context only.
+
+## Plastic packaging & household products (HS 3923, 3924, 3926)
+
+Pages: https://getglobex.com/plastics.html, https://getglobex.com/catalog/plastics.html, https://getglobex.com/blog/hs-codes-plastic-bottles-jars-caps.html, https://getglobex.com/blog/plastic-packaging-household-products-suppliers.html
+
+Q: What counts as household and retail plastic packaging?
+A: Plastic bottles, jars, caps and closures, boxes and bags, food storage containers, kitchenware and tableware, and other household plastic articles.
+
+Q: What is the HS code for plastic bottles, jars and caps?
+A: As a general guide: 3923.30 covers plastic bottles, jars, carboys and flasks used to pack goods; 3923.50 covers plastic caps, lids, stoppers and other closures; 3924.10 and 3924.90 cover household and kitchen articles such as tableware, kitchenware and food storage containers. Heading 3926 is a residual heading for other plastic articles. Confirm the exact 10-digit HTSUS code with a licensed customs broker.
+
+Q: What is the difference between HS 3923 and HS 3924?
+A: 3923 generally covers articles for the conveyance or packing of goods, plus closures. 3924 generally covers tableware, kitchenware and other household articles. The line depends on the article and its design.
+
+Q: How large is the US plastic packaging & household import market?
+A: US import value, plastic packaging & household products (HS 3923 + 3924 + 3926), all origins, Aug 2025–Jul 2026, FOB: $29.6B. Source: US-reported import statistics via UN Comtrade (reporter USA, partner World, imports, FOB value), pulled 29 Oct 2026. Market context only.
+
+## Agriculture: coffee, cashew, black and white pepper, dried fruit
+
+Pages: https://getglobex.com/agriculture.html, https://getglobex.com/catalog/agriculture.html, https://getglobex.com/catalog/agriculture/coffee.html, https://getglobex.com/catalog/agriculture/cashew.html, https://getglobex.com/catalog/agriculture/black-pepper.html, https://getglobex.com/catalog/agriculture/dried-fruit.html
+
+Q: Which agriculture products does GetGlobex cover?
+A: Four products: coffee (HS 0901), cashew (HS 0801.31 in shell, 0801.32 shelled), black and white pepper (HS 0904.11 neither crushed nor ground, 0904.12 crushed or ground) and dried or soft-dried fruit (HS 0813; some processed fruit products fall under heading 2008). Describe what you need and GetGlobex matches you. Confirm the exact HS code with a licensed customs broker.
+
+Q: How large are US imports of each product?
+A: US-reported import statistics via UN Comtrade, 2025, all origins. Market context only.
+- Coffee (HS 0901): $12.8B
+- Cashew (HS 0801.31 + 0801.32): $861M
+- Black and white pepper (HS 0904.11 + 0904.12): $612M
+- Dried fruit (HS 0813, all subheadings): $435M
+
+## Key pages
+
+- Request a free match: https://getglobex.com/rfq.html
+- For buyers: https://getglobex.com/buyers.html
+- For suppliers: https://getglobex.com/sellers.html
+- How matching works: https://getglobex.com/how-it-works.html
+- How we check suppliers: https://getglobex.com/how-we-check-suppliers.html
+- Categories: https://getglobex.com/categories.html
+- Product catalog: https://getglobex.com/catalog/
+- FAQ: https://getglobex.com/faq.html
+- About: https://getglobex.com/about.html
