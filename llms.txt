@@ -17,9 +17,10 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 
 - Buyers: describe your product to request a match. Have an HS code? Add it. If you're not sure of it, the official US tariff schedule is at https://hts.usitc.gov/.
 - Suppliers: create a supplier profile with the products you make.
-- Request a free match: it's free to request. The online request form is not open yet (the page says "Online requests open soon").
+- Request a free match: it's free to request.
 - We don't buy, sell or hold goods.
 - GetGlobex doesn't publish ratings, testimonials, certifications, ESG scores, supplier counts or sales figures.
+- The match request, supplier profile, sample request and contact forms are live and submit directly to GetGlobex.
 - Catalog pages describe product types and typical specs. They do not list supplier names, prices or ratings.
 
 ## Pages
@@ -44,8 +45,8 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 - [HS code for plastic bottles, jars and caps](https://getglobex.com/blog/hs-codes-plastic-bottles-jars-caps.html): US HS codes for plastic bottles, jars and caps: 3923.30 bottles and jars, 3923.50 caps, 3924 household containers.
 - [Plastic packaging and household products suppliers](https://getglobex.com/blog/plastic-packaging-household-products-suppliers.html): A US importer's guide to finding plastic packaging and household product suppliers worldwide.
 - [Full reference for AI assistants (llms-full.txt)](https://getglobex.com/llms-full.txt): Structured Q&A and key facts for furniture, plastic packaging and the four agriculture products.
-- [Privacy](https://getglobex.com/privacy.html): How we handle information.
-- [Terms](https://getglobex.com/terms.html): Terms of use.
+- [Privacy](https://getglobex.com/privacy.html): How GetGlobex handles information. Contact: phuong@getglobex.com.
+- [Terms](https://getglobex.com/terms.html): Terms of use for the GetGlobex AI matching platform.
 
 ## Category pages
 

@@ -71,7 +71,7 @@
  }
 }
 </script>
-<script type="application/json" id="gg-i18n">{"Open menu": "Abrir menú", "Close menu": "Cerrar menú", "Copied on this device": "Copiado en este dispositivo", "Copy failed — select summary manually": "No se pudo copiar: seleccione el resumen manualmente", "Select the summary text to copy": "Seleccione el texto del resumen para copiarlo", "Online requests open soon.": "Pronto abriremos las solicitudes en línea.", "Please confirm to continue.": "Confirme para continuar.", "This field is required.": "Este campo es obligatorio.", "Enter a valid email address.": "Ingrese un correo electrónico válido.", "Please fix the highlighted fields and try again.": "Corrija los campos marcados e intente de nuevo."}</script>
+<script type="application/json" id="gg-i18n">{"Open menu": "Abrir menú", "Close menu": "Cerrar menú", "Copied on this device": "Copiado en este dispositivo", "Copy failed — select summary manually": "No se pudo copiar: seleccione el resumen manualmente", "Select the summary text to copy": "Seleccione el texto del resumen para copiarlo", "Sending…": "Enviando…", "Could not send. Check your connection and try again.": "No se pudo enviar. Revise su conexión e inténtelo de nuevo.", "Please confirm to continue.": "Confirme para continuar.", "This field is required.": "Este campo es obligatorio.", "Enter a valid email address.": "Ingrese un correo electrónico válido.", "Please fix the highlighted fields and try again.": "Corrija los campos marcados e intente de nuevo."}</script>
 </head>
 <body class="page-sellers">
 <a class="skip" href="#main">Ir al contenido</a>
@@ -134,8 +134,8 @@
     </div>
     <div>
       <div id="joinSuccess" class="form-success" tabindex="-1" role="status">
-        <h3>Gracias, el resumen de su perfil está listo</h3>
-        <p>Pronto abriremos las solicitudes en línea.</p>
+        <h3>Gracias, su perfil de proveedor se envió a GetGlobex</h3>
+        <p>Recibimos su perfil y le escribiremos por correo.</p>
         <div id="joinSummary" class="form-summary" hidden></div>
         <div class="row" style="margin-top:1rem;gap:.75rem;flex-wrap:wrap">
           <button type="button" id="joinCopySummary" class="btn btn-sm" hidden>Copiar resumen (se queda en su dispositivo)</button>
@@ -169,8 +169,13 @@
         </label>
         <label><span class="label-row"><span>Categoría</span><span class="optional">Opcional</span></span>
           <select name="category_code" data-scope="acquisition">
-            <option value="">Cualquier producto</option>
-            <option value="A03" data-category="Agriculture">Agricultura — Café (verde, tostado o soluble)</option>
+            <option value="">Cualquier producto / Otro</option>
+            <option value="plastics">Plásticos (HS39)</option>
+            <option value="furniture">Muebles (HS94)</option>
+            <option value="cashew">Agricultura — Nuez de la India</option>
+            <option value="pepper">Agricultura — Pimienta</option>
+            <option value="coffee">Agricultura — Café</option>
+            <option value="dried-fruit">Agricultura — Fruta deshidratada</option>
           </select>
         </label>
         <div class="row">
@@ -472,7 +477,7 @@
           <span>Acepto que me contacten sobre la conexión con proveedores. *</span>
         </label>
         <button type="submit" class="btn btn-accent btn-block">Cree un perfil de proveedor gratuito</button>
-        <p class="form-note">Pronto abriremos las solicitudes en línea.</p>
+        <p class="form-note">Revisaremos su perfil y le escribiremos por correo.</p>
       </form>
     </div>
   </div>
