@@ -13,7 +13,7 @@ Q: Who is it for?
 A: Small and mid-size US importers, retailers and brands sourcing products, and suppliers worldwide that want to be matched with US importers.
 
 Q: How does a match work?
-A: 1) Request a free match and describe the product. 2) GetGlobex looks at public US customs and import records (for example, bill of lading records) for related shipments. 3) You get a focused shortlist and a free intro. You then deal with the supplier directly. There is no paid ranking.
+A: 1) Request a free match and describe the product. 2) GetGlobex looks at public US customs and import records (for example, bill of lading records) for related shipments. 3) You get a focused shortlist and a free intro. You then deal with the supplier directly. There is no paid ranking. Note: the online request form is not open yet; the Request a free match page currently says "Online requests open soon."
 
 Q: What does GetGlobex not do?
 A: It is not a supplier directory with scrolling listings, not a broker, and not a trader. It does not buy, sell or hold goods. Import records are a signal, not a certification: they do not show product quality, audits or inspections. GetGlobex does not publish ratings, testimonials, supplier counts or sales figures.
