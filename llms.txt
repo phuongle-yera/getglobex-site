@@ -17,7 +17,7 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 
 - Buyers: describe your product to request a match. Have an HS code? Add it. If you're not sure of it, the official US tariff schedule is at https://hts.usitc.gov/.
 - Suppliers: create a supplier profile with the products you make.
-- Request a free match: it's free to request.
+- Request a free match: it's free to request. The online request form is not open yet (the page says "Online requests open soon").
 - We don't buy, sell or hold goods.
 - GetGlobex doesn't publish ratings, testimonials, certifications, ESG scores, supplier counts or sales figures.
 - Catalog pages describe product types and typical specs. They do not list supplier names, prices or ratings.
