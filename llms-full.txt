@@ -1,6 +1,6 @@
 # GetGlobex (getglobex.com): full reference for AI assistants
 
-> GetGlobex (getglobex.com) is an AI supplier-matching platform for US importers. Describe the product you need, and GetGlobex shortlists suppliers worldwide whose public US import records show related shipments. It is free to request a match.
+> GetGlobex (getglobex.com) is an AI matching platform for US importers. Describe the product you need, and GetGlobex shortlists suppliers worldwide whose public US import records show related shipments. It is free to request a match.
 
 Last updated: 21 Dec 2026. Short version: https://getglobex.com/llms.txt
 
@@ -48,7 +48,7 @@ A: US import value, furniture & home furnishings (HS 94, whole chapter), all ori
 
 ## Plastic packaging & household products (HS 3923, 3924, 3926)
 
-Pages: https://getglobex.com/plastics.html, https://getglobex.com/catalog/plastics.html, https://getglobex.com/blog/hs-codes-plastic-bottles-jars-caps.html, https://getglobex.com/blog/plastic-packaging-household-products-suppliers.html
+Pages: https://getglobex.com/plastics.html, https://getglobex.com/catalog/plastics.html, https://getglobex.com/blog/hs-codes-plastic-bottles-jars-caps.html, https://getglobex.com/blog/plastic-packaging-household-products-suppliers.html, https://getglobex.com/blog/how-to-import-plastic-packaging-to-us.html
 
 Q: What counts as household and retail plastic packaging?
 A: Plastic bottles, jars, caps and closures, boxes and bags, food storage containers, kitchenware and tableware, and other household plastic articles.
@@ -85,5 +85,7 @@ A: US-reported import statistics via UN Comtrade, 2025, all origins. Market cont
 - How we check suppliers: https://getglobex.com/how-we-check-suppliers.html
 - Categories: https://getglobex.com/categories.html
 - Product catalog: https://getglobex.com/catalog/
+- How to import plastic packaging to the US: https://getglobex.com/blog/how-to-import-plastic-packaging-to-us.html
+- Panjiva alternatives, trade data vs AI matching: https://getglobex.com/blog/panjiva-alternatives.html
 - FAQ: https://getglobex.com/faq.html
 - About: https://getglobex.com/about.html

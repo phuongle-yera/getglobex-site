@@ -1,6 +1,6 @@
 # GetGlobex
 
-> GetGlobex (getglobex.com) is an AI supplier-matching platform for US importers. Tell us the product you need, and we shortlist suppliers worldwide that are already shipping it to the US. Have an HS code? Add it. It's free to request a match.
+> GetGlobex (getglobex.com) is an AI matching platform for US importers. Tell us the product you need, and we shortlist suppliers worldwide that are already shipping it to the US. Have an HS code? Add it. It's free to request a match.
 
 GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a broker, and we don't offer forex, CFD or investment products.
 
@@ -43,6 +43,8 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 - [Furniture suppliers for US retailers](https://getglobex.com/blog/furniture-suppliers-for-us-retailers.html): A US retailer's guide to finding furniture and home furnishings suppliers worldwide that already ship to the US.
 - [HS code for plastic bottles, jars and caps](https://getglobex.com/blog/hs-codes-plastic-bottles-jars-caps.html): US HS codes for plastic bottles, jars and caps: 3923.30 bottles and jars, 3923.50 caps, 3924 household containers.
 - [Plastic packaging and household products suppliers](https://getglobex.com/blog/plastic-packaging-household-products-suppliers.html): A US importer's guide to finding plastic packaging and household product suppliers worldwide.
+- [How to import plastic packaging to the US](https://getglobex.com/blog/how-to-import-plastic-packaging-to-us.html): A step-by-step guide to importing plastic packaging to the US: define your spec, find suppliers worldwide, check samples and prepare for customs.
+- [Panjiva alternatives: trade data vs AI matching](https://getglobex.com/blog/panjiva-alternatives.html): Compares trade data research with AI supplier matching and a free intro, including options for small US importers.
 - [Full reference for AI assistants (llms-full.txt)](https://getglobex.com/llms-full.txt): Structured Q&A and key facts for furniture, plastic packaging and the four agriculture products.
 - [Privacy](https://getglobex.com/privacy.html): How we handle information.
 - [Terms](https://getglobex.com/terms.html): Terms of use.
@@ -57,7 +59,7 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 
 - [Product catalog](https://getglobex.com/catalog/): Product guide with grades, forms, sizes, packing and what to ask for, across plastics, furniture, cashew, black pepper, coffee and dried fruit. Suppliers worldwide. Not a supplier directory: no supplier names.
 - [Plastic packaging catalog](https://getglobex.com/catalog/plastics.html): 74 products: bottles, jars, closures, food containers, cups and cutlery, bags, film and wrap, crates and housewares.
-- [Furniture catalog](https://getglobex.com/catalog/furniture.html): 101 products: dining, living, entryway, kitchen and bar, bedroom, mattresses, office, hospitality, outdoor, rattan and kids.
+- [Furniture catalog](https://getglobex.com/catalog/furniture.html): 126 products: dining, living, entryway, kitchen and bar, bedroom, mattresses, office, hospitality, outdoor, rattan and kids.
 - [Agriculture catalog](https://getglobex.com/catalog/agriculture.html): Cashew, black pepper, coffee and dried fruit.
 - [Cashew](https://getglobex.com/catalog/agriculture/cashew.html) (65), [Black pepper](https://getglobex.com/catalog/agriculture/black-pepper.html) (34), [Coffee](https://getglobex.com/catalog/agriculture/coffee.html) (60), [Dried fruit](https://getglobex.com/catalog/agriculture/dried-fruit.html) (57): grades, forms, packing and what to ask for.
 
