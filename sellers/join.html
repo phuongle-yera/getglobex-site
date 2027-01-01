@@ -119,8 +119,8 @@
     </div>
     <div>
       <div id="joinSuccess" class="form-success" tabindex="-1" role="status">
-        <h3>Thanks, your profile summary is ready</h3>
-        <p>Online requests open soon.</p>
+        <h3>Thanks, your supplier profile was sent to GetGlobex</h3>
+        <p>We received your profile and will follow up by email.</p>
         <div id="joinSummary" class="form-summary" hidden></div>
         <div class="row" style="margin-top:1rem;gap:.75rem;flex-wrap:wrap">
           <button type="button" id="joinCopySummary" class="btn btn-sm" hidden>Copy summary (stays on your device)</button>
@@ -154,8 +154,13 @@
         </label>
         <label><span class="label-row"><span>Category</span><span class="optional">Optional</span></span>
           <select name="category_code" data-scope="acquisition">
-            <option value="">Any product (described above)</option>
-            <option value="A03" data-category="Agriculture">Agriculture — Coffee (green, roasted or instant)</option>
+            <option value="">Any product / Other</option>
+            <option value="plastics">Plastics (HS39)</option>
+            <option value="furniture">Furniture (HS94)</option>
+            <option value="cashew">Agriculture — Cashew</option>
+            <option value="pepper">Agriculture — Pepper</option>
+            <option value="coffee">Agriculture — Coffee</option>
+            <option value="dried-fruit">Agriculture — Dried fruit</option>
           </select>
         </label>
         <div class="row">
@@ -457,7 +462,7 @@
           <span>OK to contact me about supplier matching. *</span>
         </label>
         <button type="submit" class="btn btn-accent btn-block">Create a free supplier profile</button>
-        <p class="form-note">Online requests open soon.</p>
+        <p class="form-note">We’ll review your profile and follow up by email.</p>
       </form>
     </div>
   </div>
