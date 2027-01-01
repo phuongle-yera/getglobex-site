@@ -86,6 +86,5 @@ A: US-reported import statistics via UN Comtrade, 2025, all origins. Market cont
 - Categories: https://getglobex.com/categories.html
 - Product catalog: https://getglobex.com/catalog/
 - How to import plastic packaging to the US: https://getglobex.com/blog/how-to-import-plastic-packaging-to-us.html
-- Panjiva alternatives, trade data vs AI matching: https://getglobex.com/blog/panjiva-alternatives.html
 - FAQ: https://getglobex.com/faq.html
 - About: https://getglobex.com/about.html
