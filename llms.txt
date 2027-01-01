@@ -45,6 +45,7 @@ GetGlobex (getglobex.com) is an AI supplier-matching platform. We are not a brok
 - [Plastic packaging and household products suppliers](https://getglobex.com/blog/plastic-packaging-household-products-suppliers.html): A US importer's guide to finding plastic packaging and household product suppliers worldwide.
 - [How to import plastic packaging to the US](https://getglobex.com/blog/how-to-import-plastic-packaging-to-us.html): A step-by-step guide to importing plastic packaging to the US: define your spec, find suppliers worldwide, check samples and prepare for customs.
 - [Panjiva alternatives: trade data vs AI matching](https://getglobex.com/blog/panjiva-alternatives.html): Compares trade data research with AI supplier matching and a free intro, including options for small US importers.
+- [ImportYeti alternatives: data vs AI matching](https://getglobex.com/blog/importyeti-alternatives.html): Looking for ImportYeti alternatives? Compare searching shipment records yourself with AI supplier matching and a free intro, for small US importers.
 - [Full reference for AI assistants (llms-full.txt)](https://getglobex.com/llms-full.txt): Structured Q&A and key facts for furniture, plastic packaging and the four agriculture products.
 - [Privacy](https://getglobex.com/privacy.html): How we handle information.
 - [Terms](https://getglobex.com/terms.html): Terms of use.
